@@ -1,4 +1,4 @@
-K3d Kubernetes Monitoring Lab — Prometheus & Grafana
+**K3d Kubernetes Monitoring Lab — Prometheus & Grafana**
 Overview
 This lab runs a Kubernetes cluster with K3d inside GitHub Codespaces and deploys the monitoring stack using Helm. The `kube-prometheus-stack` chart provides Prometheus, Grafana, kube-state-metrics, and related monitoring components.
 The lab demonstrates how to:
