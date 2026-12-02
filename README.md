@@ -42,7 +42,7 @@ helm version
 ```bash
 curl -s https://raw.githubusercontent.com/k3d-io/k3d/main/install.sh | bash
 
-k3d cluster create sre-lab --servers 1 --agents 1
+k3d cluster create sre-lab --servers 1 --agents 0
 ```
 Verify the cluster and Kubernetes nodes:
 ```bash
